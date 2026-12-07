@@ -1,0 +1,89 @@
+{
+  "dataset": "scikit-learn load_digits",
+  "task": "10-class handwritten digit classification (0-9)",
+  "rows": 1797,
+  "features": 64,
+  "train_rows": 1437,
+  "test_rows": 360,
+  "test_size": 0.2,
+  "random_state": 42,
+  "model": "StandardScaler + LogisticRegression(max_iter=3000, solver='lbfgs')",
+  "accuracy": 0.9722222222222222,
+  "macro_f1": 0.9719402197048348,
+  "misclassified_count": 10,
+  "classification_report": {
+    "0": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 36.0
+    },
+    "1": {
+      "precision": 0.8888888888888888,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.8888888888888888,
+      "support": 36.0
+    },
+    "2": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 35.0
+    },
+    "3": {
+      "precision": 0.9736842105263158,
+      "recall": 1.0,
+      "f1-score": 0.9866666666666667,
+      "support": 37.0
+    },
+    "4": {
+      "precision": 0.972972972972973,
+      "recall": 1.0,
+      "f1-score": 0.9863013698630136,
+      "support": 36.0
+    },
+    "5": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 37.0
+    },
+    "6": {
+      "precision": 1.0,
+      "recall": 0.9722222222222222,
+      "f1-score": 0.9859154929577465,
+      "support": 36.0
+    },
+    "7": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 36.0
+    },
+    "8": {
+      "precision": 0.8857142857142857,
+      "recall": 0.8857142857142857,
+      "f1-score": 0.8857142857142857,
+      "support": 35.0
+    },
+    "9": {
+      "precision": 1.0,
+      "recall": 0.9722222222222222,
+      "f1-score": 0.9859154929577465,
+      "support": 36.0
+    },
+    "accuracy": 0.9722222222222222,
+    "macro avg": {
+      "precision": 0.9721260358102464,
+      "recall": 0.9719047619047618,
+      "f1-score": 0.9719402197048348,
+      "support": 360.0
+    },
+    "weighted avg": {
+      "precision": 0.972370396712502,
+      "recall": 0.9722222222222222,
+      "f1-score": 0.972220642985258,
+      "support": 360.0
+    }
+  }
+}
